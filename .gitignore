@@ -1,0 +1,20 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local database and logs
+rics_data.db
+*.db
+sole_error.log
+
+# Executables and build files
+build/
+dist/
+*.spec
+*.exe
+
+# Local configuration (if it contains machine-specific settings)
+config.local.json
