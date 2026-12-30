@@ -106,4 +106,32 @@ Additional modules and supporting files will be incorporated as development prog
 
 ## Development Roadmap
 
-The project is being developed
+The project is being developed incrementally, with the goal of building a centralized retail operations application.
+
+Develop the Inventory Lookup application.
+
+Integrate Inventory Lookup into the Second Sole launcher.
+
+Establish a modular application structure.
+
+Develop Sales Tracking and transaction reporting.
+
+Implement business analytics and performance dashboards.
+
+Develop low-stock identification and reorder recommendations.
+
+Expand RICS data automation and reporting.
+
+Improve application deployment and database configuration.
+
+## About
+
+RICS Inventory Lookup is an independent software development project focused on applying programming, database management, and data analysis to practical retail operations.
+
+The project combines software development and operational problem-solving to explore how technology can improve inventory visibility, streamline workflows, and support better business decisions.
+
+Developer: Arjun Jayaraman
+
+Repository: RICS-Inventory-Lookup
+
+Published Release: v1.0.0
